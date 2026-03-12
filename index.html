@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang='ru'>
+
+<head>
+    <meta charset='UTF-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Lorem Ipsum Net</title>
+    <meta name='description' content=''>
+    <meta name='keywords' content=''>
+    <link rel='shortcut icon' href='#' type='image/x-icon'>
+    <meta property='og:title' content=''>
+    <meta property='og:description' content=''>
+    <meta property='og:image' content=''>
+    <link rel='canonical' href='https://'>
+    <link rel='stylesheet' type='text/css' href='./css/libs/normalize.min.css'>
+    <link rel='stylesheet' type='text/css' href='./css/libs/choices.min.css'>
+    <link rel='stylesheet' type='text/css' href='./css/libs/nouislider.min.css'>
+    <link rel='stylesheet' type='text/css' href='./css/style.min.css'>
+</head>
+
+<body>
+    <div class="page">
+        <header class="header">
+            <div class="li-section">
+                <div class="li-container">
+                    <div class="header__row">
+                        <div class="header__logo">
+                            <img src="./assets/img/logo.svg" alt="logo">
+                        </div>
+                        <div class="header__menu burger" data-js="burger">
+                            <div class="burger__close" data-js="burgerClose">
+                                <svg>
+                                    <use xlink:href="./assets/img/sprite.svg#close"></use>
+                                </svg>
+                            </div>
+                            <nav class="menu">
+                                <ul class="menu__list">
+                                    <li class="menu__item"><a href="javascript:void(0);">Бизнес</a></li>
+                                    <li class="menu__item"><a href="javascript:void(0);">О нас</a></li>
+                                    <li class="menu__item"><a href="javascript:void(0);">Цены</a></li>
+                                    <li class="menu__item"><a href="#order">Оформить заказ</a></li>
+                                </ul>
+                            </nav>
+                            <div class="burger__overlay" data-js="burgerClose"></div>
+                        </div>
+                        <div class="header__burger" data-js="burgerOpen">
+                            <svg>
+                                <use xlink:href="./assets/img/sprite.svg#burger"></use>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="li-section intro">
+                <div class="li-section__bg">
+                    <picture>
+                        <source media="(max-width: 499px)" srcset="./assets/img/intro_bg_mob.webp">
+                        <img src="./assets/img/intro_bg.webp" alt="intro">
+                    </picture>
+                </div>
+                <div class="li-container">
+                    <div class="intro__content">
+                        <div class="title">
+                            <h1><span>Lorem ipsum</span> dolor sit ametconsectetur <span>adipiscing</span></h1>
+                        </div>
+                        <div class="text">
+                            <p class="h2">At vero eos et accusamus et iusto odio dignissimos ducimus!</p>
+                            <ul>
+                                <li>Totam rem aperiam eaque ipsa</li>
+                                <li>Sit voluptatem accusantium doloremque laudantium</li>
+                                <li>Sed ut perspiciatis, unde omnis iste natus error</li>
+                            </ul>
+                        </div>
+                        <div class="intro__btns">
+                            <a href="#order" class="li-btn">Заказать</a>
+                            <a href="javascript:void(0);" class="li-btn li-btn--white">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="li-section order" id="order">
+                <div class="li-section__bg">
+                    <img src="./assets/img/order_bg.webp" alt="">
+                </div>
+                <div class="li-container">
+                    <div class="order__content">
+                        <div class="order__header">
+                            <div class="title title--h2 title--light">
+                                <h2>Оформление <span>Заказа</span></h2>
+                            </div>
+                            <div class="order__subtitle">Перед заполнением формы ознакомьтесь с&nbsp;нашей схемой
+                                работы!
+                            </div>
+                        </div>
+                        <div class="steps">
+                            <div class="step">
+                                <div class="step__icon">
+                                    <img src="./assets/img/steps/step_1.svg" alt="search">
+                                </div>
+                                <div class="step__text">Lorem ipsum dolor sit amet</div>
+                            </div>
+                            <div class="step">
+                                <div class="step__icon">
+                                    <img src="./assets/img/steps/step_2.svg" alt="percent">
+                                </div>
+                                <div class="step__text">Сonsecteturadipiscing elit</div>
+                            </div>
+                            <div class="step">
+                                <div class="step__icon">
+                                    <img src="./assets/img/steps/step_3.svg" alt="file">
+                                </div>
+                                <div class="step__text">Sed do eiusmod tempor</div>
+                            </div>
+                            <div class="step">
+                                <div class="step__icon">
+                                    <img src="./assets/img/steps/step_4.svg" alt="message">
+                                </div>
+                                <div class="step__text">Esse cillum dolore eu fugiat</div>
+                            </div>
+                            <div class="step">
+                                <div class="step__icon">
+                                    <img src="./assets/img/steps/step_5.svg" alt="money">
+                                </div>
+                                <div class="step__text">Excepteur sint occaecat cupidatat non proident</div>
+                            </div>
+                        </div>
+                        <form action="#" class="order-form">
+                            <div class="order-form__fields">
+                                <div class="field">
+                                    <select class="field__input" name="system" data-js="select"
+                                        data-placeholder="Выберите тип системы">
+                                        <option value="Sed ut perspiciatis">Sed ut perspiciatis</option>
+                                        <option value="Nemo enim ipsam">Nemo enim ipsam</option>
+                                        <option value="Et harum quidem">Et harum quidem</option>
+                                        <option value="Temporibus autem">Temporibus autem</option>
+                                        <option value="Itaque earum rerum">Itaque earum rerum</option>
+                                        <option value="Et harum quidem2">Et harum quidem</option>
+                                        <option value="Temporibus autem2">Temporibus autem</option>
+                                        <option value="Itaque earum rerum2">Itaque earum rerum</option>
+                                    </select>
+                                </div>
+                                <div class="field">
+                                    <input class="field__input" name="email" type="email" required
+                                        placeholder="Ваш e-mail">
+                                </div>
+                                <div class="field">
+                                    <input class="field__input" name="firstName" type="text" placeholder="Ваше имя">
+                                </div>
+                                <div class="field field--wide range" data-js="field">
+                                    <input class="field__hidden" type="text" name="range" data-js="rangeInput" readonly>
+                                    <div class="range__header">
+                                        <div class="range__title">Sed ut perspiciatis, unde omnis iste natus</div>
+                                        <div class="range__view" data-js="rangeView"></div>
+                                    </div>
+                                    <div class="range__range" data-js="range"></div>
+                                </div>
+                                <div class="field field-file" data-js="field">
+                                    <label>
+                                        <input class="field__hidden" name="file" type="file" data-js="fieldFileInput">
+                                        <span class="field-file__view field__input" data-js="fieldFile">
+                                            <div class="field-file__icon">
+                                                <svg>
+                                                    <use xlink:href="./assets/img/sprite.svg#input_file"></use>
+                                                </svg>
+                                            </div>
+                                            <div class="field-file__clear" data-js="fieldFileClear">
+                                                <svg>
+                                                    <use xlink:href="./assets/img/sprite.svg#close"></use>
+                                                </svg>
+                                            </div>
+                                            <span class="field-file__name" data-js='fieldFileName'>Прикрепить
+                                                файл</span>
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                            <button class="li-btn order-form__submit" type="submit">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="li-section">
+                <div class="li-container">
+                    <div class="footer__row">
+                        <div class="footer__copyright">© 2018 «LoremIpsum.net» Все права защищены.</div>
+                        <div class="footer__block">
+                            <div class="footer-item">
+                                <span class="footer-item__icon">
+                                    <svg>
+                                        <use xlink:href="./assets/img/sprite.svg#qiwi"></use>
+                                    </svg>
+                                </span>
+                                <span class="footer-item__text">Qiwi wallet</span>
+                            </div>
+                            <div class="footer-item">
+                                <span class="footer-item__icon">
+                                    <svg>
+                                        <use xlink:href="./assets/img/sprite.svg#ya"></use>
+                                    </svg>
+                                </span>
+                                <span class="footer-item__text">Yandex Money</span>
+                            </div>
+                            <div class="footer-item">
+                                <span class="footer-item__icon">
+                                    <svg>
+                                        <use xlink:href="./assets/img/sprite.svg#webm"></use>
+                                    </svg>
+                                </span>
+                                <span class="footer-item__text">Web Money</span>
+                            </div>
+                        </div>
+                        <div class="footer__block">
+                            <a href="mailto:info@ipsum228.com" class="footer-item">
+                                <span class="footer-item__icon">
+                                    <svg>
+                                        <use xlink:href="./assets/img/sprite.svg#mail"></use>
+                                    </svg>
+                                </span>
+                                <span class="footer-item__text">info@ipsum228.com</span>
+                            </a>
+                            <a href="javascript:void(0);" class="footer-item">
+                                <span class="footer-item__icon">
+                                    <svg>
+                                        <use xlink:href="./assets/img/sprite.svg#vk"></use>
+                                    </svg>
+                                </span>
+                                <span class="footer-item__text">Мы вконтакте</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script type='text/javascript' src='./js/libs/choices.min.js'></script>
+    <script type='text/javascript' src='./js/libs/nouislider.min.js'></script>
+    <script type='text/javascript' src='./js/build-es6.min.js'></script>
+</body>
+
+</html>
